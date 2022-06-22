@@ -7,15 +7,15 @@ The nice and shiny generators are SGS. We have a few SGS vectors, meaning they c
 ## Holzworth
 We still love the Holzworths, even though they are crappier than the SGS generators. They have two scalar outputs. Remember to unplug a Holzworth from the computer before you turn it on. 
 
-#Homebrew
-##The doubler box
+# Homebrew
+## The doubler box
 The doubler box is a digitally attenuated frequency doubler, designed and assembled by Jeffrey Wack (jeffwack111@gmail.com) in the summer of 2021. The box has two modes, "bypass" and "doubler." In both modes the signal is first attenuated below the target power. Then it is optionally doubled and filtered before being amplified to the target power. The amplification is always by a fixed amount, meaning the output power is determined by the attenuation at the first step.
 ![schematic](https://user-images.githubusercontent.com/54071722/175060979-8347c909-61f5-46a8-a2bd-b237532effca.jpeg)
+Above is the schematic you will find inside the box itself. Look in Z:\Datasheets\Doubler Box to find datasheets for all individual components.
 
+## Temperature logger
 
-##Temperature logger
-
-##Temperature stabilized box
+## Temperature stabilized box
 
 # Arbitrary waveform generators
 An AWG is a fancy digital-to-analog converter that we use to create pulse shaping envelopes. Ours is called the HDAWG
